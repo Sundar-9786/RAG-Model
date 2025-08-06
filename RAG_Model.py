@@ -47,7 +47,7 @@ def answer_question(index, embeddings, chunks, query):
     return response.text
 
 # --- STREAMLIT UI ---
-st.title("📄 PDF Q&A using Gemini + FAISS (RAG)")
+st.title("📄 RAG Based Q&A ChatBot using Gemini + FAISS ")
 
 uploaded_file = st.file_uploader("Upload a PDF file", type=["pdf"])
 
